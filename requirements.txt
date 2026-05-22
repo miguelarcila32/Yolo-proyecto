@@ -1,0 +1,22 @@
+# Detección de objetos
+ultralytics>=8.3.0
+
+# Dataset
+roboflow>=1.1.0
+
+# Visión por computadora
+opencv-python>=4.9.0
+imutils>=0.5.4
+
+# Deep Learning (instalar primero con --index-url para CPU)
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2.0
+torchvision>=0.17.0
+
+# OCR para leer texto de las placas
+easyocr>=1.7.1
+
+# Métricas y visualización
+pandas>=2.0.0
+matplotlib>=3.8.0
+numpy>=1.26.0
