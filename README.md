@@ -96,7 +96,7 @@ yolo-main/
 
 ### 1. Clonar el repositorio
 ```bash
-git clone <url-del-repositorio>
+git clone <https://github.com/miguelarcila32/Yolo-proyecto.git>
 cd yolo-main
 ```
 
